@@ -15,6 +15,12 @@ const mealPrepRecipes = [
         pageCount: 1,
         hasLocalProject: false,
     },
+    {
+        recipeName: "endless-deploy",
+        categories: "github",
+        pageCount: 1,
+        hasLocalProject: false,
+    },
 ];
 const categories = [
     {
