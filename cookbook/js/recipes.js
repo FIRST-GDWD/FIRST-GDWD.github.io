@@ -225,12 +225,12 @@ const mealPrepRecipes = [
         pageCount: 1,
         hasLocalProject: true,
     },
-    // {
-    //     recipeName: "side-by-side-responsive",
-    //     categories: "miscellaneous",
-    //     pageCount: 2,
-    //     hasLocalProject: true,
-    // },
+    {
+        recipeName: "side-by-side-responsive",
+        categories: "responsiveness",
+        pageCount: 2,
+        hasLocalProject: true,
+    },
     {
         recipeName: "contact-form",
         categories: "miscellaneous",
@@ -294,6 +294,10 @@ const categories = [
     {
         label: "Grid",
         value: "grid",
+    },
+    {
+        label: "Responsiveness",
+        value: "responsiveness",
     },
 ];
 const ROOT_RECIPE_FOLDER = "recipes";
