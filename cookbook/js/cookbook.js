@@ -264,13 +264,16 @@ function addRecipeEventHandlers(recipeName, recipeHTMLPath) {
     let recipeIframeId = `${recipeName}${IFRAME_ID_POSTFIX}`;
 
     document.getElementById(recipeIframeId).onload = function() {
-        const rawTitle =
-            this.contentDocument.getElementsByTagName("title")[0].innerHTML;
-        const cleanedTitle = 
-            rawTitle.replace(` - ${document.title}`, "");
-        document.getElementById(recipeHeadingId).innerHTML = cleanedTitle;
-        recipeDocs[recipeName] = this.contentDocument;
-        this.onload = null;
+        const titleElement = 
+            this.contentDocument.getElementsByTagName("title")[0];
+        if (titleElement) {
+            const rawTitle = titleElement.innerHTML;
+            const cleanedTitle = 
+                rawTitle.replace(` - ${document.title}`, "");
+            document.getElementById(recipeHeadingId).innerHTML = cleanedTitle;
+            recipeDocs[recipeName] = this.contentDocument;
+            this.onload = null;
+        }
     }
 
     document.getElementById(recipeHeadingId).onmouseover = function() {
