@@ -4,8 +4,14 @@
 const recipeNames = [];
 const mealPrepRecipes = [
     {
+        recipeName: "reset-wordpress-password",
+        categories: "wordpress, infinityfree",
+        pageCount: 1,
+        hasLocalProject: false,
+    },
+    {
         recipeName: "wordpress-caching",
-        categories: "wordpress",
+        categories: "wordpress, pantheon",
         pageCount: 1,
         hasLocalProject: false,
     },
@@ -30,6 +36,14 @@ const categories = [
     {
         label: "GitHub",
         value: "github",
+    },
+    {
+        label: "InfinityFree",
+        value: "infinityfree",
+    },
+    {
+        label: "Pantheon",
+        value: "pantheon",
     },
 ];
 const ROOT_RECIPE_FOLDER = "troubleshooting";
