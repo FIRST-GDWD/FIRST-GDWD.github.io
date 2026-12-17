@@ -10,6 +10,12 @@ const mealPrepRecipes = [
         hasLocalProject: false,
     },
     {
+        recipeName: "infinityfree-wordpress-setup-manual",
+        categories: "setup, infinityfree, wordpress",
+        pageCount: 1,
+        hasLocalProject: false,
+    },
+    {
         recipeName: "creating-a-post",
         categories: "wordpress",
         pageCount: 1,
